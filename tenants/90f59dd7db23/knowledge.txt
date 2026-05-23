@@ -1,0 +1,18 @@
+Google Support and Pricing Overview
+=====================================
+
+Google offers a wide range of products and services, each backed by flexible support options and pricing plans designed to meet the needs of individuals, small businesses, and large enterprises alike.
+
+GOOGLE WORKSPACE PRICING
+--------------------------
+Google Workspace, formerly known as G Suite, is Google's flagship productivity suite. It includes Gmail, Google Drive, Docs, Sheets, Slides, Meet, and more. Pricing starts at the Business Starter plan at $6 per user per month, offering 30 GB of pooled storage. The Business Standard plan is available at $12 per user per month with 2 TB of pooled storage and enhanced Meet features. For larger organizations, the Business Plus plan costs $18 per user per month, including advanced security and compliance tools. Enterprise plans are available with custom pricing tailored to organizational needs.
+
+GOOGLE CLOUD PRICING
+----------------------
+Google Cloud Platform (GCP) operates on a pay-as-you-go model, meaning you only pay for what you use. Services such as Compute Engine, Cloud Storage, BigQuery, and Kubernetes Engine are billed based on usage metrics like compute hours, data stored, and data transferred. Google also offers sustained use discounts and committed use contracts for predictable workloads, helping businesses reduce costs significantly.
+
+GOOGLE SUPPORT OPTIONS
+------------------------
+Google provides multiple tiers of support depending on the product and plan. Free users have access to the Google Help Center, community forums, and self-service documentation. Paid Workspace subscribers receive email and chat support, with higher-tier plans including 24/7 phone support and faster response times. Google Cloud customers can choose from Basic (free), Standard, Enhanced, and Premium support plans, with Premium offering a dedicated Technical Account Manager.
+
+Overall, Google's pricing structure is competitive and scalable, ensuring businesses of all sizes can find a plan that fits their budget and support requirements.

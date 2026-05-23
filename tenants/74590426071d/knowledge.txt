@@ -1,0 +1,18 @@
+Oracle Support and Pricing Overview
+=====================================
+
+Oracle is a global technology leader offering a comprehensive suite of cloud applications, database solutions, and infrastructure services. Its pricing and support structure is designed to serve businesses of all sizes, from startups to Fortune 500 enterprises.
+
+ORACLE CLOUD INFRASTRUCTURE (OCI) PRICING
+-------------------------------------------
+Oracle Cloud Infrastructure operates on a pay-as-you-go model, offering competitive pricing across compute, storage, networking, and database services. Oracle is widely recognized for providing up to 50% lower pricing compared to other major cloud providers. Key services include Compute Virtual Machines, Autonomous Database, Object Storage, and Kubernetes Engine. Oracle also offers Universal Credits, a flexible pricing model that allows businesses to apply prepaid credits across any OCI service, maximizing cost efficiency. Free Tier options are available, giving users access to select services indefinitely at no cost.
+
+ORACLE APPLICATIONS PRICING
+-----------------------------
+Oracle's enterprise applications, including Oracle ERP Cloud, HCM Cloud, and CX Cloud, are offered on a subscription basis. Pricing varies based on the number of users, modules selected, and contract length. Oracle NetSuite, its popular ERP solution for mid-sized businesses, starts at a base license fee plus a per-user monthly cost, typically ranging from $99 to $999 per user depending on the modules and customizations required.
+
+ORACLE SUPPORT OPTIONS
+------------------------
+Oracle offers multiple support tiers to ensure business continuity. Oracle Software Technical Support provides access to patches, updates, and the My Oracle Support portal. Premier Support covers the full product lifecycle with 24/7 access to technical experts. Extended Support and Sustaining Support options are available for older product versions. For cloud customers, Oracle provides dedicated support through its Cloud Customer Connect community and account management teams.
+
+Oracle's robust pricing flexibility and multilevel support make it a trusted choice for enterprises seeking reliable, scalable technology solutions.
